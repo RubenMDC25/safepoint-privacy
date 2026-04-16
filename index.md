@@ -2,6 +2,8 @@
 
 # SafePoint Privacy Policy
 
+---
+
 **Effective date:** April 2025
 **Last updated:** April 2025
 
